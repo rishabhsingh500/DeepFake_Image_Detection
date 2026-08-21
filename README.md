@@ -1,5 +1,8 @@
 # Deepfake Detection using ResNet50
 
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-GitHub_Pages-6c5ce7?style=for-the-badge)](https://rishabhsingh500.github.io/DeepFake_Image_Detection/)
+[![GitHub](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/rishabhsingh500/DeepFake_Image_Detection)
+
 A deep learning-based system for detecting deepfake images using a fine-tuned ResNet50 model with PyTorch. This project implements a binary classifier to distinguish between real and AI-generated/manipulated face images.
 
 ## Features
@@ -32,8 +35,8 @@ pytorch-grad-cam>=1.4.0
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
-cd deepfake-detection
+git clone https://github.com/rishabhsingh500/DeepFake_Image_Detection.git
+cd DeepFake_Image_Detection
 ```
 
 2. Install the required packages:
